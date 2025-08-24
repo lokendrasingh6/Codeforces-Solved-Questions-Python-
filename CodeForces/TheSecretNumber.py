@@ -1,4 +1,6 @@
 #Jai Shri Ram!
+
+#Question Link https://codeforces.com/contest/2132/problem/B
 t = int(input())
 while t>0:
     n = int(input())
